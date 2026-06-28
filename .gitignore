@@ -1,0 +1,13 @@
+# --- Large binaries that exceed GitHub's 100 MB file limit ---
+# Regenerate locally: NAIP via script 01, SAM checkpoint auto-downloads in script 03.
+01_04_tree_detection/results/data/raw/davis_naip_2022.tif
+01_04_tree_detection/results/data/sam_vit_b_01ec64.pth
+*.pth
+
+# --- Caches / build artifacts / OS junk ---
+__pycache__/
+*.pyc
+.DS_Store
+docs/.fig_cache/
+06_07_climate_roads/results/cache/
+**/__huggingface_repos__.json
